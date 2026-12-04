@@ -1,0 +1,26 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { Provider } from 'react-redux';
+import store from './store/store';
+import { ToastProvider } from './context/ToastContext';
+import { SocketProvider } from './context/SocketContext';
+import App from './App';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import './styles/app.css';
+import './styles/pages/public.css';
+import './styles/pages/candidate.css';
+import './styles/pages/recruiter.css';
+import './styles/pages/admin.css';
+import './styles/pages/shared.css';
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <Provider store={store}>
+      <ToastProvider>
+        <SocketProvider>
+          <App />
+        </SocketProvider>
+      </ToastProvider>
+    </Provider>
+  </StrictMode>
+);

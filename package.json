@@ -1,0 +1,7 @@
+{
+  "name": "hiresphere",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix client"
+  }
+}

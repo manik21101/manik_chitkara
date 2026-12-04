@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment
+.env
+server/.env
+client/.env
+
+# Build outputs
+client/dist/
+dist/
+build/
+
+# Uploaded files
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/resumes/.gitkeep
+!server/uploads/avatars/.gitkeep
+!server/uploads/logos/.gitkeep
+
+# Vercel
+.vercel
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

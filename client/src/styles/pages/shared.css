@@ -1,0 +1,10 @@
+/* Account settings and notifications */
+.page-shared h1 {
+  color: var(--hs-ink);
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.page-shared .content-card { overflow: hidden; border-radius: var(--hs-radius-lg); }
+.page-shared .form-control, .page-shared .form-select { border-radius: 0.6rem; }
+.page-shared .divide-y-border > div { padding-block: 0.95rem; border-color: rgba(22, 31, 26, 0.06); }
